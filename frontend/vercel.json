@@ -1,0 +1,12 @@
+{
+  
+  "buildCommand": "npm run build",
+  "builds": [{ "src": "package.json", "use": "@vercel/static-build" }],
+  "installCommand": "npm install",
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}
